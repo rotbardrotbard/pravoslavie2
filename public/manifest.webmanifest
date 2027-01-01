@@ -1,0 +1,15 @@
+{
+  "name": "Православные",
+  "short_name": "Православные",
+  "description": "Православный ежедневник внутри Одноклассников: святцы и посты, молитвослов, стих дня, Библия и жития, храмы рядом",
+  "lang": "ru",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1b1a18",
+  "theme_color": "#1b1a18",
+  "icons": [
+    { "src": "/icons/seraph-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/seraph-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/seraph-180.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ]
+}
